@@ -11,6 +11,4 @@
 
 🔗 Featured projects : Made a Monte-Carlo Portfolio Risk Simulator using NumPy 
 
-⭐ Fun fact or motto : I love pokemon and my fav one is hydreigon.
-
 🎯 Current goals - Current goal is to contribute to Open Source more and more. 
